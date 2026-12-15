@@ -1,0 +1,58 @@
+[
+ {
+  "kode": "ID0011133",
+  "nama": "KCP JAKARTA MENARA ASTRA",
+  "area": "AREA JAKARTA FATMAWATI",
+  "region": "RO JAKARTA 2",
+  "alamat": "Menara Astra Lt 2 Unit L2, Jl. Jenderal Sudirman Blok Kav No.5-6, RT.10/RW.6, Kel. Karet Tengsin, Kec. Tanah Abang, Kota Jakarta Pusat"
+ },
+ {
+  "kode": "ID0011134",
+  "nama": "KCP DEPOK GDC",
+  "area": "AREA DEPOK",
+  "region": "RO JAKARTA 2",
+  "alamat": "Boulevard Grand Depok City, ruko Sektor Anggrek 1 No. D1/5 - D1/6, Kec. Sukmajaya, Kota Depok"
+ },
+ {
+  "kode": "ID0011122",
+  "nama": "KCP JAKARTA MATRAMAN",
+  "area": "AREA JAKARTA SAHARJO",
+  "region": "RO JAKARTA 3",
+  "alamat": "Jalan Matraman Raya No.34, Kel. Kebon Manggis, Kec. Matraman, Kota Jakarta Timur"
+ },
+ {
+  "kode": "ID0011130",
+  "nama": "KCP JAKARTA LAPANGAN ROS",
+  "area": "AREA JAKARTA SAHARJO",
+  "region": "RO JAKARTA 3",
+  "alamat": "Jalan K.H. Abdullah Syafi'ie No.5, Kel. Bukit Duri, Kec. Tebet, Kota Jakarta Selatan"
+ },
+ {
+  "kode": "ID0011132",
+  "nama": "KCP JAKARTA AM SANGAJI",
+  "area": "AREA JAKARTA THAMRIN",
+  "region": "RO JAKARTA 1",
+  "alamat": "Gd. Gurita Lintas Samudera, Jl. A.M Sangaji No. 42-44, Kel. Petojo Utara, Kec. Gambir Jakarta Pusat"
+ },
+ {
+  "kode": "ID0011124",
+  "nama": "KCP BEKASI PONDOK TIMUR",
+  "area": "AREA BEKASI",
+  "region": "RO JAKARTA 3",
+  "alamat": "Ruko East timur No 5-6 Jalan Raya Mustikasari, Kel. Mustikasari, Kec. Mustika Jaya, Kota Bekasi"
+ },
+ {
+  "kode": "ID0011131",
+  "nama": "KCP JAKARTA CIPINANG MELAYU",
+  "area": "AREA JAKARTA RAWAMANGUN",
+  "region": "RO JAKARTA 3",
+  "alamat": "Jalan Raya Jatiwaringin Blok A No.3, Kel. Cipinang Melayu, Kec. Makasar Kota Jakarta Timur"
+ },
+ {
+  "kode": "ID0011119",
+  "nama": "KCP JAKARTA PIK",
+  "area": "AREA JAKARTA KELAPA GADING",
+  "region": "RO JAKARTA 3",
+  "alamat": "Ruko Crown Golf Blok B No 61-62, Jl Marina Raya, Kel. Kamal Muara, Kec. Penjaringan, Kota Jakarta Utara"
+ }
+]

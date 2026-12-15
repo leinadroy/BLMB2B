@@ -1,0 +1,17 @@
+# Data sensitif — JANGAN di-push (repo ini public)
+# Berisi password akun cabang, data customer, order, dan stok.
+*.xlsx
+*.xls
+*.csv
+~$*
+backup/
+
+# Gambar / screenshot kerja
+*.jpeg
+*.jpg
+*.png
+
+# Lain-lain
+.claude/
+.DS_Store
+Thumbs.db
