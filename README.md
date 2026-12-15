@@ -73,7 +73,5 @@ Password akun **tidak pernah** disimpan di repo atau di plugin. Password diketik
 
 ## Catatan
 
-- `blm-export-order-excel.php` di root dan `plugins/blm-filter-wholesale.php` adalah salinan lama.
-  Versi terbaru ada di folder `plugins/<nama-plugin>/`.
 - File `RENCANA-*.md` berisi rencana dan status perubahan di situs (billing, import user, optimasi CSS/JS,
   filter wholesale).
